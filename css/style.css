@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    font-family: 'Lato', sans-serif;
+    margin: 0 auto;
+    width: 75%;
+    text-align: center;
+    
+}
+
+.header h1 {
+    text-transform: uppercase;
+}
+
+.image-container {   
+    clip-path: circle(50% at 50% 50%);
+    background-image: url('../img/profile1.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    width: 450px;
+    margin: 2rem auto;  
+}
+
+.navigation ul li {
+    border: 1px solid black;
+    border-radius: 5px;
+    display: inline-block;
+    font-size: 2rem;
+    padding: 1rem;
+    width: 16rem;
+    margin: 3rem 0;
+}
+
+.navigation ul li:not(:last-child) {
+    margin-right: 6rem;
+}
+
+
+.main-container {
+    margin: 0 auto;
+    width: 75%;
+}
+
+.main-container div {
+    margin-bottom: 2rem;
+    box-sizing: border-box;
+}
+
+.main-container h1 {
+    margin-bottom: 5rem;
+}
+
+.main-container p {
+    text-align: justify;
+}
+
+.footer {
+    font-size: 2rem;
+    padding: 2rem;
+}
+
+.footer ul {
+    list-style: none;
+    margin-bottom: 3rem;
+}
+
+.footer ul li {
+    display: inline-block;
+    margin: 2rem;
+}
+
+.footer ul a {
+    color: #777;
+    text-decoration: none;
+}
+
+
+@media (min-width: 480px) {
+    body {
+        background-color: #f0e6d2;
+    }
+
+    .container {
+        width: 100%;
+        color: #2c3e50;
+    }
+
+    .image-container {   
+        background-image: url('../img/profile2.jpg');
+    }
+
+    .navigation ul li {
+        display: block;
+        font-size: 1rem;
+        margin: 0;
+        width: 100%;
+        border: 2px solid #d4a574;
+        color: #2c3e50;
+    }
+    .navigation ul li:not(:last-child) {
+        border-bottom: none;
+    }
+    
+
+    .main-container {
+        padding: 0.75rem;
+        width: 100%;
+    }
+
+    .main-container h1 {
+        margin: 1rem auto;
+    }
+
+    .main-container div {
+        background-color: rgba(212, 165, 116, 0.2);
+        padding: 1rem;
+        border: 2px solid #d4a574;
+    }
+}
+
+
+@media (min-width: 768px) {
+    body {
+        background-color: #e8f4f8;
+    }
+
+    .container {
+        color: #1a5f7a;
+    }
+
+    .image-container {   
+        background-image: url('../img/profile3.jpg');
+    }
+
+    .navigation ul li {
+        border: 2px solid #4db8d9;
+        color: #1a5f7a;
+    }
+
+    .main-container div {
+        background-color: rgba(77, 184, 217, 0.2);
+        border: 2px solid #4db8d9;
+    }
+}
+
+
+@media (min-width: 1024px) {
+    body {
+        background-color: #f3e8d8;
+    }
+
+    .container {
+        color: #5a3a2a;
+    }
+
+    .image-container {   
+        background-image: url('../img/profile4.jpg');
+    }
+
+    .navigation ul li {
+        border: 2px solid #a67c52;
+        color: #5a3a2a;
+    }
+
+    .main-container div {
+        background-color: rgba(166, 124, 82, 0.2);
+        border: 2px solid #a67c52;
+    }
+}
+
+
+@media (min-width: 1200px) {
+    body {
+        background-color: #e8f5e9;
+    }
+
+    .container {
+        color: #1b5e20;
+    }
+
+    .image-container {   
+        background-image: url('../img/profile1.jpg');
+    }
+
+    .navigation ul li {
+        border: 2px solid #66bb6a;
+        color: #1b5e20;
+        display: inline-block;
+        width: 16rem;
+    }
+
+    .navigation ul li:not(:last-child) {
+        margin-right: 6rem;
+    }
+
+    .main-container {
+        width: 75%;
+    }
+
+    .main-container h1 {
+        margin-bottom: 1rem;
+    }
+
+    .main-container div {
+        background-color: rgba(102, 187, 106, 0.2);
+        border: 2px solid #66bb6a;
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+        overflow: hidden;
+    }
+
+    .header h1 {
+        margin: 3rem auto;
+    }
+}
+
+
